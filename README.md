@@ -1,3 +1,15 @@
+<!-- repository-notice:start -->
+> **本分支简介**：AstrBot 插件代码创建与迭代工具，支持文件修改和动态执行。
+>
+> **来源**：本仓库分支来自 [DITF16/astrbot_plugin_self_iterative_core](https://github.com/DITF16/astrbot_plugin_self_iterative_core)，保留 DITF16 及贡献者署名；非 AstrBot 官方插件。
+>
+> **许可**：沿用 [AGPL-3.0](LICENSE)，修改和分发应保留声明并按适用条款提供对应源码。
+>
+> **免责声明**：插件涉及文件写入和生成代码的动态执行，可能影响宿主或数据。请备份、审查和测试生成结果；生成成功不等于代码正确或适合发布。内容按“现状”提供，不作担保；保证排除与责任范围以适用法律及已有许可为准，不排除法定责任，也不增加与许可证冲突的限制。权利问题可通过[维护者 GitHub 主页](https://github.com/wuyaomin248-stack)联系。
+<!-- repository-notice:end -->
+
+---
+
 # self_iterative_core (自迭代核心插件)
 
 <div align="center">
